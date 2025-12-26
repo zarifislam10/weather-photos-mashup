@@ -1,0 +1,15 @@
+# OAuth tokens (contains sensitive credentials)
+tokens.json
+
+# API credentials (contains client_id and client_secret)
+config.js
+
+# Node modules (if you add any later)
+node_modules/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
